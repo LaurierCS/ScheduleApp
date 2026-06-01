@@ -48,7 +48,7 @@
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.4.2",
-    "vitest": "^2.1.0"
+    "vitest": "^4.1.0"
   },
   "pnpm": {
     "overrides": {
